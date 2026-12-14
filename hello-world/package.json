@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "description": "\"This is my first node.js Project\"",
   "license": "ISC",
-  "author": "",
+  "author": "Priyanshu",
   "type": "commonjs",
   "main": "hello.js",
   "scripts": {
