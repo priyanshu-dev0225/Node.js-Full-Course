@@ -1,0 +1,12 @@
+An HTTP Method tells the server what action the client wants to perform on a resource (data).
+
+In simple words, when your frontend or Postman sends a request to your backend API, the HTTP method tells the backend what to do.
+
+Example:
+
+Imagine you have a user management application.
+1. You want to see user details → GET
+2. You want to register a new user → POST
+3. You want to update all user details → PUT
+4. You want to update only the user's email → PATCH
+5. You want to delete a user → DELETE
